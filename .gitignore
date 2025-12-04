@@ -1,0 +1,25 @@
+# Node Specific Directories and Files
+/node_modules
+/dist
+/build
+npm-debug.log
+.npm/
+.yarn/
+*.tgz
+
+# Editor/IDE Configuration Directories
+.vscode/
+.idea/
+
+# Environment Variables and Development Files
+# Excludes environment files
+.env
+.env.local
+
+# Logs and Temporary Data
+logs
+*.log
+/tmp
+
+# Test Artifacts
+/coverage
